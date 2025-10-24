@@ -1,0 +1,18 @@
+Model B (pruned max_depth=3)
+
+Akurasi Train: 0.831
+Akurasi Test : 0.810
+
+=== Classification Report ===
+              precision    recall  f1-score   support
+
+           0       0.81      0.89      0.84       157
+           1       0.81      0.70      0.75       111
+
+    accuracy                           0.81       268
+   macro avg       0.81      0.79      0.80       268
+weighted avg       0.81      0.81      0.81       268
+
+=== Confusion Matrix ===
+[[139  18]
+ [ 33  78]]

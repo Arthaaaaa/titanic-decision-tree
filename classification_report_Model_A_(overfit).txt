@@ -1,0 +1,18 @@
+Model A (overfit)
+
+Akurasi Train: 0.981
+Akurasi Test : 0.754
+
+=== Classification Report ===
+              precision    recall  f1-score   support
+
+           0       0.79      0.80      0.79       157
+           1       0.71      0.69      0.70       111
+
+    accuracy                           0.75       268
+   macro avg       0.75      0.74      0.75       268
+weighted avg       0.75      0.75      0.75       268
+
+=== Confusion Matrix ===
+[[125  32]
+ [ 34  77]]
